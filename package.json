@@ -1,0 +1,22 @@
+{
+  "name": "bun-elysia-template",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "dev:server": "bun run --cwd apps/server dev",
+    "dev:client": "bun run --cwd apps/client dev"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.55.0",
+    "oxlint": "^1.70.0",
+    "ultracite": "7.8.3"
+  },
+  "peerDependencies": {
+    "typescript": "^6"
+  }
+}
